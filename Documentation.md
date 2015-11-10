@@ -7,6 +7,7 @@
  * [C API](http://solettaproject.github.io/docs/c-api/)
 
 # Hardware
+* [[Board Detection]]
 * [[Edison Instructions]]
 * [[Galileo and Galileo Gen2 Instructions]]
 * [[MinnowBoard MAX Instructions]]
